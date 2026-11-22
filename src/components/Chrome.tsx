@@ -58,10 +58,7 @@ export function Nav() {
   }, [open])
 
   return <header className="site-header" ref={header}>
-    <div className="brand">
-      <TLink to="/" className="brand-name" aria-label="Sumit Yadav, home">Sumit Yadav</TLink>
-      <img className="brand-crest" src="/logos/iim-calcutta.png" alt="IIM Calcutta" width="36" height="36" />
-    </div>
+    <TLink to="/" className="home-link" aria-current={pathname === '/' ? 'page' : undefined}>Home</TLink>
     <nav className="primary-nav" aria-label="Primary">
       <TLink to="/work" aria-current={pathname === '/work' ? 'page' : undefined}>Work</TLink>
       <TLink to="/projects" aria-current={pathname === '/projects' ? 'page' : undefined}>Projects</TLink>

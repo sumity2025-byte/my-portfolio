@@ -5,13 +5,9 @@ html.scroll-locked { overflow: hidden; }
 
 /* Header. Solid background on purpose: a backdrop-filter would trap the fixed menu inside it. */
 .site-header { position: fixed; inset: 0 0 auto; z-index: 50; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px 0 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
-.brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
-.brand-name { display: inline-flex; align-items: center; min-height: 44px; font: 900 1.35rem/1 var(--display); text-transform: uppercase; white-space: nowrap; }
-/* The crest occupies the left square of the institute's bilingual logo. */
-.brand-crest { display: block; flex: none; width: 34px; height: 34px; object-fit: cover; object-position: left center; mix-blend-mode: multiply; }
 .primary-nav { display: flex; align-items: center; flex: none; }
-.primary-nav a { display: flex; align-items: center; height: 44px; padding: 0 7px; font-size: .88rem; font-weight: 600; }
-.primary-nav a[aria-current=page] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.home-link, .primary-nav a { display: flex; align-items: center; height: 44px; padding: 0 7px; font-size: .88rem; font-weight: 600; }
+.home-link[aria-current=page], .primary-nav a[aria-current=page] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .menu-button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
 .menu-button[aria-expanded=true] { background: var(--ink); color: var(--bg); }
 
@@ -38,19 +34,10 @@ html.scroll-locked { overflow: hidden; }
   :root { --contact-bar-height: calc(64px + env(safe-area-inset-bottom)); }
   body { padding-bottom: var(--contact-bar-height); }
 }
-@media (max-width: 379px) {
-  .site-header { padding-inline: 8px 2px; gap: 4px; }
-  .brand { gap: 4px; }
-  .brand-name { font-size: 1.15rem; }
-  .brand-crest { width: 30px; height: 30px; }
-  .primary-nav a { padding-inline: 3px; font-size: .84rem; }
-}
 @media (min-width: 900px) {
   .site-header { height: 64px; padding: 0 16px 0 28px; }
-  .brand-name { font-size: 1.6rem; }
-  .brand-crest { width: 40px; height: 40px; }
   .primary-nav { gap: 4px; }
-  .primary-nav a { padding: 0 12px; font-size: .92rem; }
+  .home-link, .primary-nav a { padding: 0 12px; font-size: .92rem; }
   .site-menu-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; padding-top: 24px; }
   .contact-bar { display: none; }
 }

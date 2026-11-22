@@ -1,9 +1,12 @@
 /* Opening section */
 .home-hero { display: grid; gap: 16px; padding-block: 20px 18px; }
 .home-eyebrow { font: 500 .72rem/1.5 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
-.home-name { margin-top: 10px; font-size: clamp(4.5rem, 19vw, 9rem); line-height: .88; }
+.home-identity { display: flex; align-items: center; gap: clamp(16px, 3vw, 42px); margin-top: 10px; }
+.home-name { font-size: clamp(4.5rem, 19vw, 9rem); line-height: .88; }
 .home-name > span { display: block; }
-.home-lede { margin-top: 12px; max-width: 53ch; font-size: 1.06rem; line-height: 1.48; }
+/* The institute's crest occupies the left square of its bilingual logo. */
+.home-crest { flex: none; width: clamp(64px, 10vw, 100px); height: auto; aspect-ratio: 1; object-fit: cover; object-position: left center; mix-blend-mode: multiply; }
+.home-lede { margin-top: 12px; max-width: 46ch; font-size: 1.06rem; line-height: 1.48; text-wrap: pretty; }
 .employers { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; padding: 12px 0; border-block: 1px solid var(--line); }
 .employers img { display: block; width: auto; }
 .employers img[alt=Blinkit] { border-radius: 6px; }
