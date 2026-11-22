@@ -38,6 +38,11 @@
 .cases-pause { display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 13px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); font-size: .78rem; font-weight: 600; cursor: pointer; }
 .cases-pause:hover { background: var(--ink); color: var(--bg); }
 
+@media (max-width: 700px) {
+  .cases-track { margin-inline: 18px; padding-inline: 0; scroll-padding-inline: 0; }
+  .case-card { min-width: 0; flex-basis: 100%; }
+}
+
 @media (min-width: 900px) {
   .cases-track { --gutter: max(28px, (100% - 1240px) / 2); }
   .case-card { flex-basis: calc((100% - 24px) / 3); }

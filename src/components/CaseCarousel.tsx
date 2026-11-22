@@ -175,7 +175,7 @@ export default function CaseCarousel() {
     onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setHolding(false) }}>
     <div className="wrap home-section-head">
       <h2 id="cases-title">Selected cases</h2>
-      <span className="cases-position" aria-hidden="true">{active + 1} / {count} · swipe</span>
+      <span className="cases-position" aria-hidden="true">{active + 1} / {count}</span>
     </div>
     <div className="cases-track" ref={track} onScroll={onScroll}>
       {FEATURED_CASES.map((item, i) => <article key={item.id} className="case-card" aria-roledescription="slide" aria-label={`${i + 1} of ${count}: ${item.tag}`}>
