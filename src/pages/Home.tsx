@@ -10,7 +10,7 @@ export default function Home() {
       <div className="home-intro">
         <p className="home-eyebrow">Strategy · Consulting · Product · Growth</p>
         <h1 className="display home-name" id="home-title"><span>Sumit</span> <span>Yadav<span className="o">.</span></span></h1>
-        <p className="home-lede">Generalist, Strategy &amp; Ops at <b>Blinkit</b>. MBA, <b>IIM Calcutta</b> ’25. B.Tech, NIT Kurukshetra.</p>
+        <p className="home-lede">I test product ideas on the store floor at <b>Blinkit</b>. Changing the order of a pick list cut time per item by 10%. At <b>Shopdeck</b>, I helped 42 brands improve profitability by finding where returns and ad spend eroded their margins.</p>
         <ul className="employers" aria-label="Organisations I have worked with">{EMPLOYERS.map(employer =>
           <li key={employer.name}>{employer.src
             ? <img src={employer.src} alt={employer.name} width={employer.width} height={employer.height} />

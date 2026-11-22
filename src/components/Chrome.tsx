@@ -58,15 +58,14 @@ export function Nav() {
   }, [open])
 
   return <header className="site-header" ref={header}>
-    <TLink to="/" className="brand">
-      <span className="brand-name">Sumit Yadav</span>
-      <span className="brand-school">IIM Calcutta</span>
-    </TLink>
+    <div className="brand">
+      <TLink to="/" className="brand-name" aria-label="Sumit Yadav, home">Sumit Yadav</TLink>
+      <img className="brand-crest" src="/logos/iim-calcutta.png" alt="IIM Calcutta" width="36" height="36" />
+    </div>
     <nav className="primary-nav" aria-label="Primary">
       <TLink to="/work" aria-current={pathname === '/work' ? 'page' : undefined}>Work</TLink>
-      <TLink to="/#cases">Cases</TLink>
-      <a className="wide-only" href={SITE.resume} target="_blank" rel="noreferrer">Strategy CV</a>
-      <TLink className="wide-only nav-contact" to="/contact" aria-current={pathname === '/contact' ? 'page' : undefined}>Contact</TLink>
+      <TLink to="/projects" aria-current={pathname === '/projects' ? 'page' : undefined}>Projects</TLink>
+      <TLink to="/skills" aria-current={pathname === '/skills' ? 'page' : undefined}>Skills</TLink>
       <button ref={button} className="menu-button" type="button" aria-expanded={open} aria-controls="site-menu"
         aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(value => !value)}>
         {open ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
