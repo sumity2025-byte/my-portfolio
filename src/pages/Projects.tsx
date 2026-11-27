@@ -7,7 +7,7 @@ import { Showcase } from '../fx/Showcase'
 export default function Projects() {
   return (
     <>
-      <PageHead eyebrow={PROJECTS.length + ' case studies'} title={<>Selected <span className="o">projects.</span></>}
+      <PageHead eyebrow="Strategy · Growth · Product" title={<>Case <span className="o">studies.</span></>}
         lede="What should a client pay? Where is a brand losing margin? Which product change merits a wider rollout? These cases show how I approached each decision and what followed." />
       <Showcase items={PROJECTS} />
       <section className="document-shelf wrap" aria-labelledby="document-shelf-title">

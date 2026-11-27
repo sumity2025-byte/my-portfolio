@@ -8,7 +8,7 @@ export type ChapterId = keyof typeof chapterTitles
 export const chapterIds = Object.keys(chapterTitles) as ChapterId[]
 
 export const pageTitles: Record<string, string> = {
-  '/': 'Home', '/story': 'My story', '/work': 'Work experience', '/projects': 'Projects',
+  '/': 'Home', '/story': 'My story', '/work': 'Work experience', '/projects': 'Case studies',
   '/proof': 'Proof', '/skills': 'Skills', '/education': 'Education', '/contact': 'Contact',
   ...Object.fromEntries(chapterIds.map(id => ['/' + id, chapterTitles[id]])),
 }

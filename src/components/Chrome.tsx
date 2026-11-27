@@ -9,8 +9,8 @@ import { lockScroll } from '../lib/gsap'
 
 const PORTFOLIO_LINKS = [
   { to: '/work', label: 'Work experience' },
-  { to: '/#cases', label: 'Cases' },
-  { to: '/projects', label: 'Projects' },
+  { to: '/#cases', label: 'Featured cases' },
+  { to: '/projects', label: 'Case studies' },
   { to: '/proof', label: 'Proof & results' },
   { to: '/skills', label: 'Skills' },
   { to: '/education', label: 'Education' },
@@ -61,8 +61,8 @@ export function Nav() {
     <TLink to="/" className="home-link" aria-current={pathname === '/' ? 'page' : undefined}>Home</TLink>
     <nav className="primary-nav" aria-label="Primary">
       <TLink to="/work" aria-current={pathname === '/work' ? 'page' : undefined}>Work</TLink>
-      <TLink to="/projects" aria-current={pathname === '/projects' ? 'page' : undefined}>Projects</TLink>
-      <TLink to="/skills" aria-current={pathname === '/skills' ? 'page' : undefined}>Skills</TLink>
+      <TLink to="/projects" aria-current={pathname === '/projects' ? 'page' : undefined}>Case studies</TLink>
+      <TLink to="/awards" aria-current={pathname === '/awards' ? 'page' : undefined}>Awards</TLink>
       <button ref={button} className="menu-button" type="button" aria-expanded={open} aria-controls="site-menu"
         aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(value => !value)}>
         {open ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}

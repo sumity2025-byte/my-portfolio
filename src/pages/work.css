@@ -33,5 +33,6 @@
 }
 @media (max-width: 510px) {
   .sample-grid { grid-template-columns: minmax(0,1fr); }
+  .work-role h2 { font-size: clamp(2rem, 15.5vw, 3rem); }
 }
 @media (prefers-reduced-motion: reduce) { .sample-preview img { transition: none; } }
