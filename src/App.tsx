@@ -1,3 +1,4 @@
+import CvViewer from './components/CvViewer'
 import { lazy, Suspense, useEffect } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { ContactBar, Footer, Nav } from './components/Chrome'
@@ -55,6 +56,7 @@ function Shell() {
       </main>
       <Footer />
       <ContactBar />
+      <CvViewer />
     </>
   )
 }

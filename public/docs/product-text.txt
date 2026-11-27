@@ -1,0 +1,70 @@
+Sumit Yadav
+sumity2025@email.iimcal.ac.in|+91 97285 02596|linkedin.com/in/sumit-yadav1|sumityadav07.github.io/portfolio
+
+Education
+
+Indian Institute of Management Calcutta Jul 2023 – Mar 2025
+Master of Business Administration (MBA) CGPA: 6.44/9
+CAT 99.64 percentile (QA: 99.83 percentile); converted 12/15 IIM calls
+National Institute of Technology, Kurukshetra Jul 2017 – May 2021
+B.Tech – Mechanical Engineering CGPA: 8.36/10
+AIR 2070/1.2L+ in GATE-ME (2021); Indian Navy B.Tech Cadet Entry selectee; Academic Excellence Award
+
+
+Skills
+
+Product:Product Lifecycle Mgmt, 0→1 & 1→100 Scaling, PRD Writing, A/B Testing, Stakeholder Mgmt, Agile/Scrum
+Analytics:Funnel & Conversion Optimization, Market Sizing, Competitive Analysis, Unit Economics, LTV/CAC, Cohort Analysis
+Tools:Figma, SQL, Tableau, JIRA, Mixpanel, Google Analytics, Superset, Advanced Excel (Pivot Tables, Macros, Solver)
+
+Work Experience
+
+Total Full-Time Experience: 32 Months
+Blinkit Commerce Pvt Ltd (Blinkit), Gurugram May 2025 – Present (11 months)
+Generalist|Product, Strategy & Operations
+–Owned productfor2,300+dark stores;achieved 100% layout digitizationand built anetwork-wide bin-ID framework.
+–Conductedfield discovery across50+ dark stores; authored PRD and designed end-to-end digitization flow adopted chain-wide.
+–Built prioritization engineandexecution dashboardfrom0→1;cut inventory varianceby43% across 2,300+ stores.
+–Developed 4 diagnostic heatmapsonspatial engine; improvedplacement accuracyby22%andcut complaintsby23%.
+–Piloted picklist suppressionto enforcepick-path adherence; lifted adherence43%→92%pan-India,reducingPPI by10%.
+–Led product-led redesignofLT store layouts; drove18% GMV upliftper sq. ft. and raisedspace utilisationby1.5x.
+–Designed FEFO inventory logicwithbatch segregationfor perishables and pharma; drove76% declinein expiry complaints.
+–Spearheaded 10+ member cross-functionalteam (product, engg, ops) todefine, ship, andscale 15+ pilots pan-India.
+–Automated storage-to-replenishmentintegration, eliminating manual flows and improvingreplenishment accuracyto90%.
+Shopdeck, Bengaluru Sep 2022 – May 2023 (8 months)
+Assistant Manager – Growth
+–DroveINR100 Cr+/annumfor 80+ clients; grew order volume0→3M/yearvia CTR, CPR, and drop-off funnel optimization.
+–Scoped 20+ Superset dashboards; cutconsultant analysis timeby30%and reduced client escalation meetings by20/week.
+–Shipped 5+ merchant dashboard features(bulk grouping,WhatsApp cart-drop,product coupons); alllive on prod.
+–Authored 100-pointpre-live checklist and25-stepcampaign SOP; standardized go-live for500+ clientsacross80 consultants.
+–Boosted profitabilityof42 firms (118% inc.)from a portfolio of80+ clients; attained9/10 CSAT(50% aboveteam avg).
+–Formulateddiagnostic frameworks for RTO and marketing fluctuations; deployed as troubleshooting SOP across80 consultants.
+Adani Enterprises Ltd., Mundra Jan 2022 – Jul 2022 (6 months)
+Senior Engineer
+–Ownedend-to-endvendor evaluationfor RMHS (INR 180 Cr+) & Steam Dryer (INR 55 Cr+) across15+ intl. suppliers.
+–Reviewed 200+ technical documentsfrom China Nerin & TCE; built abid evaluation frameworkfor10+ intl. suppliers.
+–Managed vehicle logistics for1,000+ employeesat Mundra; achieved25% logistics cost reductionby strategic fleet planning.
+UPS Lakshmi, Rohtak – Aerospace and Industrial Fasteners Manufacturer Jun 2021 – Jan 2022 (7 months)
+Graduate Engineer Trainee – B2B Sales
+–Served as SPOC for9+ accountsincl.Honeywell and Boeing; generated the highest-ever monthly revenue ofINR 5 Cr/mn.
+–Achieved 60% increasein Honeywell sales toINR 80 Lakhs, upholding95%+ on-time delivery&zero quality rejections.
+–Managed demand-driven procurementfor50+ critical itemsvia3-year demand forecastanalysis; handled100+ RFQs.
+–Reduced setup timeby67%(12 hrs to 4 hrs) byautomating machine & line processesusingSMED Lean technique.
+–Achieved 25% (INR 80 lakh) cost reduction;saved 380+ man-hoursbyapplying six-sigma waste reductiontools.
+
+Internships
+
+Accenture Strategy and Consulting, Gurugram May 2024 – Jun 2024 (2 months)
+Strategy Analyst Intern
+–Scrutinized 5 intl. vendor proposals,leveraging 50+ metricstobuildastructured vendor evaluation framework.
+–Designedabottom-up should-cost model; identifiedactionable cost leversacross15+ driversfor10% budget savings.
+X-Culture International Consulting Program, Global Virtual Team Aug 2024 – Dec 2024 (5 months)
+International Business Consultant
+–Led GTM & market entry for an intl. FMCG client (competitive benchmarking, segmentation); rankedTop 40%of 1,000+ teams.
+–Ranked Top 5%onpeer evaluations(4.9/5) among6,500+global students; rated5.0/5oneffort, IP, andtechnical skills.
+–Ranked Top 9.1%individually among6,500+students;consulting reportscored5.2/7, Top40%of1,000+ global teams.
+
+Achievements and Certifications
+
+Competitive:CAT99.64%ile(QA: 99.83%ile); top 1.5%ile NDA twice; Indian Navy selectee; GATE AIR2070/1.2L+ in ME.
+Certifications:Completed10+ certificationsin Strategy, Consulting, and PM at93%+ avg.;2 from Oxford University.

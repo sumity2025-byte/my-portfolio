@@ -1,4 +1,4 @@
-import { SITE } from '../data'
+import { CvLink } from './CvViewer'
 
 const tracks = [
   {
@@ -38,8 +38,8 @@ export default function CertificationArchive() {
       </li>)}</ul>
     </section>)}
     <div className="credential-cvs"><h3>My CVs</h3>
-      <a className="btn btn-ghost" href={SITE.resume} target="_blank" rel="noreferrer">Strategy CV (PDF) ↗</a>
-      <a className="btn btn-ghost" href={SITE.productCv} target="_blank" rel="noreferrer">Product &amp; growth CV (PDF) ↗</a>
+      <CvLink className="btn btn-ghost" cv="strategy">Strategy CV (PDF)</CvLink>
+      <CvLink className="btn btn-ghost" cv="product">Product &amp; growth CV (PDF)</CvLink>
     </div>
   </section>
 }

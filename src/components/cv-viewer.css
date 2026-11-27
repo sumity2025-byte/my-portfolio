@@ -1,0 +1,14 @@
+.cv-viewer { position: fixed; inset: 0; margin: auto; padding: 0; width: min(960px, 96vw); height: 94dvh; max-height: 100dvh; border: 1px solid var(--line); background: var(--bg2); color: var(--ink); }
+.cv-viewer[open] { display: flex; flex-direction: column; }
+.cv-viewer::backdrop { background: #151511ab; }
+.cv-viewer header { display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.cv-viewer h2 { flex: 1; font-size: clamp(1.35rem, 4vw, 2rem); }
+.cv-viewer header a { font: 600 .85rem var(--sans); text-decoration: underline; }
+.cv-viewer header button { display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.cv-paper { flex: 1; overflow: auto; overscroll-behavior: contain; }
+.cv-page { display: block; width: 100%; padding: 0; border: 0; background: white; cursor: zoom-in; }
+.cv-page[aria-pressed=true] { width: max(175%, 900px); cursor: zoom-out; }
+.cv-page img { display: block; width: 100%; height: auto; }
+@media(max-width: 600px) { .cv-viewer { width: 100%; max-width: 100%; height: 100dvh; border: 0; } }
+.cv-view-mode { align-self: flex-start; padding: 6px 14px; background: transparent; border: 0; color: inherit; text-decoration: underline; cursor: pointer; }
+.cv-text { flex: 1; width: 100%; border: 0; background: white; }

@@ -1,3 +1,4 @@
+import { CvLink } from './CvViewer'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { Check, Copy, Download, Mail, Menu, MessageCircle, Phone, X } from 'lucide-react'
@@ -75,8 +76,8 @@ export function Nav() {
         <section><h2>Activities &amp; recognition</h2><MenuLinks links={ACTIVITY_LINKS} /></section>
         <section><h2>Résumés</h2>
           <div className="menu-cvs">
-            <a className="menu-cv-primary" href={SITE.resume} target="_blank" rel="noreferrer">Strategy CV</a>
-            <a href={SITE.productCv} target="_blank" rel="noreferrer">Product &amp; Growth CV</a>
+            <CvLink className="menu-cv-primary" cv="strategy">Strategy CV</CvLink>
+            <CvLink cv="product">Product &amp; Growth CV</CvLink>
           </div>
         </section>
       </div>
@@ -87,7 +88,7 @@ export function Nav() {
 /** Always-visible contact actions at the bottom of the screen on phones and tablets. */
 export function ContactBar() {
   return <nav className="contact-bar" aria-label="Quick contact">
-    <a className="contact-bar-cv" href={SITE.resume} target="_blank" rel="noreferrer"><Download size={18} aria-hidden="true" />CV<span className="sr-only"> (Strategy, PDF)</span></a>
+    <CvLink className="contact-bar-cv" cv="strategy"><Download size={18} aria-hidden="true" />CV<span className="sr-only"> (Strategy, PDF)</span></CvLink>
     <a href={'tel:' + SITE.phone}><Phone size={20} aria-hidden="true" />Call</a>
     <a href={SITE.whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={20} aria-hidden="true" />WhatsApp</a>
     <a href={'mailto:' + SITE.email}><Mail size={20} aria-hidden="true" />Email</a>
@@ -125,8 +126,8 @@ export function Footer() {
       <div className="footer-email"><a href={'mailto:' + SITE.email}>{SITE.email}</a><CopyEmail /></div>
       <p className="footer-phone"><a href={'tel:' + SITE.phone}>{SITE.phoneLabel}</a> · <a href={SITE.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a></p>
       <div className="footer-actions">
-        <a className="footer-cv" href={SITE.resume} target="_blank" rel="noreferrer">Strategy CV</a>
-        <a href={SITE.productCv} target="_blank" rel="noreferrer">Product &amp; Growth CV</a>
+        <CvLink className="footer-cv" cv="strategy">Strategy CV</CvLink>
+        <CvLink cv="product">Product &amp; Growth CV</CvLink>
         <a href={SITE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </div>
       <nav className="footer-links" aria-label="Portfolio directory">

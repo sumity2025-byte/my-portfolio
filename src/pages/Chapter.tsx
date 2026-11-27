@@ -1,5 +1,6 @@
+import { CvLink } from '../components/CvViewer'
 import { PageHead } from '../components/Chrome'
-import { ACHIEVE, LIVE_PROJECTS, SITE } from '../data'
+import { ACHIEVE, LIVE_PROJECTS } from '../data'
 import { TLink } from '../fx/PageTransition'
 import { BlockReveal } from '../fx/Text'
 import { chapterTitles, type ChapterId } from '../chapters'
@@ -84,7 +85,7 @@ export default function Chapter({ id }: { id: ChapterId }) {
         <h2 className="display-sm">Extracurricular activities</h2>
         <div className="chapter-entries">{campusEntries.map(item => <section key={item.title}><h3>{item.title}</h3><p>{item.paragraphs[0]}</p></section>)}</div>
       </section>}
-      {id === 'live-projects' ? <CertificationArchive /> : <div className="wrap"><a className="btn btn-ghost" href={SITE.resume} target="_blank" rel="noreferrer">Strategy CV (PDF) ↗</a></div>}
+      {id === 'live-projects' ? <CertificationArchive /> : <div className="wrap"><CvLink className="btn btn-ghost" cv="strategy">Strategy CV (PDF)</CvLink></div>}
     </article>
   </>
 }

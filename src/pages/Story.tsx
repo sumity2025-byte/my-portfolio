@@ -1,6 +1,7 @@
+import { CvLink } from '../components/CvViewer'
 import AboutStory from '../components/AboutStory'
 import WorkFilm from '../components/WorkFilm'
-import { DOCS, SITE } from '../data'
+import { DOCS } from '../data'
 import './story.css'
 
 const WORKING_FILES = [
@@ -16,7 +17,7 @@ export default function Story() {
     <section className="working-files wrap" aria-labelledby="working-files-title">
       <header>
         <div><p className="eyebrow">Working documents</p><h2 id="working-files-title">Inside the work<span className="o">.</span></h2></div>
-        <a className="btn btn-ghost" href={SITE.productCv} target="_blank" rel="noreferrer">Product &amp; Growth CV ↗</a>
+        <CvLink className="btn btn-ghost" cv="product">Product &amp; Growth CV</CvLink>
       </header>
       <WorkFilm ready />
       <div className="bio-links">{WORKING_FILES.map(([title, href]) =>

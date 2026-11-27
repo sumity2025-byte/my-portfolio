@@ -1,3 +1,4 @@
+import { CvLink } from '../components/CvViewer'
 import { ArrowUpRight, Mail, MessageSquare, Phone, UserRound } from 'lucide-react'
 import { SITE } from '../data'
 import { BlockReveal } from '../fx/Text'
@@ -16,7 +17,7 @@ export default function Contact() {
       <p className="eyebrow">Sumit Yadav</p>
       <BlockReveal onScroll={false}><h1 className="display" id="contact-title">Get in <br />touch<span className="o">.</span></h1></BlockReveal>
       <p className="contact-note">I’m looking for opportunities in strategy consulting, growth and product. If your team is hiring, I’d love to hear about the role.</p>
-      <a className="btn btn-ghost" href={SITE.resume} target="_blank" rel="noreferrer">Read my Strategy CV <ArrowUpRight size={17} aria-hidden="true" /></a>
+      <CvLink className="btn btn-ghost" cv="strategy">Read my Strategy CV <ArrowUpRight size={17} aria-hidden="true" /></CvLink>
     </header>
     <ul className="contact-channels">{channels.map(({label,detail,href,icon: Icon,external}) =>
       <li key={label}><a href={href} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined}>

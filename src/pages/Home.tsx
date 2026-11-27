@@ -13,7 +13,7 @@ export default function Home() {
           <h1 className="display home-name" id="home-title"><span>Sumit</span> <span>Yadav<span className="o">.</span></span></h1>
           <img className="home-crest" src="/logos/iim-calcutta.png" alt="IIM Calcutta" width="88" height="88" />
         </div>
-        <p className="home-lede">I’m a mechanical engineer by training. I’ve led <b>15+ product pilots</b> at Blinkit and helped Shopdeck merchants reach <b>3 million orders a year</b>.</p>
+        <p className="home-lede">I work on the economics of retail. At Shopdeck, I studied what made merchants profitable. Today I shape the tools that Blinkit’s store teams use every day.</p>
         <ul className="employers" aria-label="Organisations I have worked with">{EMPLOYERS.map(employer =>
           <li key={employer.name}>{employer.src
             ? <img src={employer.src} alt={employer.name} width={employer.width} height={employer.height} />
