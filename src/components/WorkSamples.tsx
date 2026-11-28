@@ -1,3 +1,4 @@
+import { AssetLink } from '../components/CvViewer'
 import { ArrowUpRight } from 'lucide-react'
 import { DOCS } from '../data'
 
@@ -40,10 +41,10 @@ export default function WorkSamples({ role }: { role: string }) {
           aria-label="Silent Figma walkthrough of a bin transfer" aria-describedby="migration-caption" />
         <figcaption id="migration-caption">Location migration <span>Figma walkthrough</span></figcaption>
       </figure>}
-      {items.map(item => <a className="sample-link" key={item.src} href={item.href ?? item.src} target="_blank" rel="noreferrer">
+      {items.map(item => <AssetLink label={item.title} className="sample-link" key={item.src} href={item.href ?? item.src}>
         <div className="sample-preview"><img loading="lazy" src={item.src} alt={item.alt} /></div>
         <span className="sample-caption">{item.title}<ArrowUpRight size={17} aria-hidden="true" /></span>
-      </a>)}
+      </AssetLink>)}
     </div>
   </div>
 }

@@ -1,3 +1,4 @@
+import { AssetLink } from '../components/CvViewer'
 import type { ChapterId } from '../chapters'
 import './evidence.css'
 
@@ -50,7 +51,7 @@ export function ChapterEvidence({ id }: { id: ChapterId }) {
     <h2 id="source-heading">{collection.heading}</h2>
     <div className={'source-grid' + (collection.records.length === 1 ? ' source-solo' : '')}>
       {collection.records.map(item => <figure key={item.file}>
-        <a className="source-print" href={item.href ?? '/work/evidence/' + item.file + '.webp'} target="_blank" rel="noreferrer" aria-label={'Open ' + item.title}><img src={'/work/evidence/' + item.file + '.webp'} alt={item.alt} loading="lazy" /></a>
+        <AssetLink label={item.title} className="source-print" href={item.href ?? '/work/evidence/' + item.file + '.webp'} aria-label={'Open ' + item.title}><img src={'/work/evidence/' + item.file + '.webp'} alt={item.alt} loading="lazy" /></AssetLink>
         <figcaption><h3>{item.title}</h3><p>{item.description}</p></figcaption>
       </figure>)}
     </div>

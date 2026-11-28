@@ -1,3 +1,4 @@
+import { AssetLink } from '../components/CvViewer'
 import { CvLink } from '../components/CvViewer'
 import AboutStory from '../components/AboutStory'
 import WorkFilm from '../components/WorkFilm'
@@ -21,7 +22,7 @@ export default function Story() {
       </header>
       <WorkFilm ready />
       <div className="bio-links">{WORKING_FILES.map(([title, href]) =>
-        <a key={title} href={href} target="_blank" rel="noreferrer">{title} ↗</a>
+        <AssetLink label={title} key={title} href={href}>{title} ↗</AssetLink>
       )}</div>
     </section>
   </>

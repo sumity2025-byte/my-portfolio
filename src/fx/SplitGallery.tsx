@@ -1,3 +1,4 @@
+import { AssetLink } from '../components/CvViewer'
 import { useEffect, useRef } from 'react'
 import type { KeyboardEvent } from 'react'
 import './pack-effects.css'
@@ -60,9 +61,9 @@ export default function SplitGallery({ items = documents, reversed = false }: {
     row.current?.querySelectorAll('a')[event.key === 'ArrowLeft' ? 0 : 1]?.focus()
   }
   return <div className="pack-gallery" ref={row} onKeyDown={arrow} data-reversed={reversed}>
-    {items.map(item => <a key={item.href+item.src} href={item.href} target="_blank" rel="noreferrer" className="pack-gallery-item">
+    {items.map(item => <AssetLink label={item.title} key={item.href+item.src} href={item.href} className="pack-gallery-item">
       <div className="pack-gallery-print"><img src={item.src} alt={item.alt} loading="lazy" /></div>
       <div className="pack-gallery-copy"><h3>{item.title}</h3><span aria-hidden="true">↗</span><p>{item.caption}</p></div>
-    </a>)}
+    </AssetLink>)}
   </div>
 }

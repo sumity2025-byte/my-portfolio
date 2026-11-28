@@ -1,3 +1,4 @@
+import { AssetLink } from '../components/CvViewer'
 import { CvLink } from './CvViewer'
 
 const tracks = [
@@ -29,12 +30,12 @@ export default function CertificationArchive() {
   return <section className="credential-archive wrap" id="certifications" aria-labelledby="credential-heading">
     <h2 className="display-sm" id="credential-heading">Certifications</h2>
     {tracks.map(track => <section key={track.title} className="credential-track">
-      <header><h3>{track.title}</h3><a href={track.source} target="_blank" rel="noreferrer">Full verification PDF ↗</a></header>
+      <header><h3>{track.title}</h3><AssetLink label={track.title} href={track.source}>Full verification PDF ↗</AssetLink></header>
       <ul>{track.courses.map(([title,issuer,file,page]) => <li key={file}>
-        <a href={track.source + '#page=' + page} target="_blank" rel="noreferrer">
+        <AssetLink label={title} href={track.source + '#page=' + page}>
           <img src={'/work/evidence/' + file + '.webp'} alt="" loading="lazy" width="110" height="78" />
           <span><small>{issuer}</small><b>{title}</b></span><i aria-hidden="true">↗</i>
-        </a>
+        </AssetLink>
       </li>)}</ul>
     </section>)}
     <div className="credential-cvs"><h3>My CVs</h3>
