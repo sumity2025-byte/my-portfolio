@@ -8,12 +8,12 @@ export default function Home() {
   return <>
     <section className="home-hero wrap" aria-labelledby="home-title">
       <div className="home-intro">
-        <p className="home-eyebrow">Strategy · Consulting · Product · Growth</p>
+        <p className="home-eyebrow">Strategy · Consulting · Growth · Product</p>
         <div className="home-identity">
           <h1 className="display home-name" id="home-title"><span>Sumit</span> <span>Yadav<span className="o">.</span></span></h1>
           <img className="home-crest" src="/logos/iim-calcutta.png" alt="IIM Calcutta" width="88" height="88" />
         </div>
-        <p className="home-lede">I work on the economics of retail. At Shopdeck, I studied what made merchants profitable. Today I shape the tools that Blinkit’s store teams use every day.</p>
+        <p className="home-lede">I work across business strategy, consulting, growth, and product. I’ve scoped a product rollout at Blinkit, worked on funnel conversion at Shopdeck, and built a cost model at Accenture Strategy. The case studies below show how I use research and data to make decisions.</p>
         <ul className="employers" aria-label="Organisations I have worked with">{EMPLOYERS.map(employer =>
           <li key={employer.name}>{employer.src
             ? <img src={employer.src} alt={employer.name} width={employer.width} height={employer.height} />

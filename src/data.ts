@@ -30,7 +30,7 @@ export type Role = {
   id: string; company: string; /** Shorter name for one-line lists. */ short?: string; title: string; period: string; months: string; points: string[]; key: string; keyLabel: string
 }
 export const ROLES: Role[] = [
-  { id: 'blinkit', company: 'Blinkit', key: '2,300+', keyLabel: 'dark stores', title: 'Generalist | Strategy, Growth & Operations', period: 'May 2025 – Present', months: 'Current role', points: [
+  { id: 'blinkit', company: 'Blinkit', key: '2,300+', keyLabel: 'dark stores', title: 'Generalist | Strategy, Growth & Product', period: 'May 2025 – Present', months: 'Current role', points: [
     "Led Ops & Product Strategy to digitize 100% of 2,300+ stores via co-designed mapping logic for optimized picking & putaway.",
     "Led field discovery across 50+ stores to diagnose workflow gaps; built mobile/HSD validation gates, cutting errors by >70%.",
     "Reduced inventory variance by 43% across 2,300+ stores by building audit-prioritization logic and an execution dashboard.",
@@ -46,7 +46,7 @@ export const ROLES: Role[] = [
     "Ranked Top 5% on peer evaluations (4.9/5) among 6,500+ global students; rated 5.0/5 on effort, IP, and technical skills.",
     "Ranked Top 9.1% individually among 6,500+ students; consulting report scored 5.2/7, Top 40% of 1,000+ global teams.",
   ]},
-  { id: 'accenture', company: 'Accenture Strategy and Consulting', short: 'Accenture Strategy', key: '10%', keyLabel: 'potential budget saving', title: 'Strategy Analyst Intern', period: 'May – Jun 2024', months: '2 mo', points: [
+  { id: 'accenture', company: 'Accenture Strategy and Consulting', short: 'Accenture Strategy', key: '10%', keyLabel: 'potential budget saving', title: 'Strategy Analyst Intern', period: 'Apr – May 2024', months: '2 mo', points: [
     "Scrutinized 5 intl. vendor proposals, leveraging 50+ metrics to curate a structured bid evaluation report for the client.",
     "Designed a should-cost model; identified actionable cost levers across 15+ cost drivers for 10% budget optimization.",
   ]},
@@ -62,7 +62,7 @@ export const ROLES: Role[] = [
     "Synthesized 200+ technical documents from China Nerin & TCE; delivered a bid evaluation report covering 10+ intl. suppliers.",
     "Managed vehicle logistics for 1,000+ employees at Mundra; delivered 25% logistics cost reduction by strategic fleet planning.",
   ]},
-  { id: 'ups-lakshmi', company: 'UPS Lakshmi', key: '₹5 Cr', keyLabel: 'in a single month', title: 'Graduate Engineer Trainee – B2B Sales', period: 'Jun 2021 – Jan 2022', months: '7 mo', points: [
+  { id: 'ups-lakshmi', company: 'UPS Lakshmi', key: '₹5 Cr', keyLabel: 'in a single month', title: 'Graduate Engineer Trainee – B2B Sales', period: 'Jul 2021 – Jan 2022', months: '7 mo', points: [
     "Served as SPOC for 9+ accounts incl. Honeywell and Boeing; generated highest-ever monthly revenue of INR 5 Cr/mn.",
     "Drove 60% increase in Honeywell sales to INR 80 Lakhs, upholding 95%+ on-time delivery and zero rejections across all orders.",
     "Coordinated procurement for 50+ critical items by analysing a 3-year demand forecast; independently handled 100+ RFQs.",
