@@ -11,7 +11,7 @@ export const SITE = {
 
 /** The four numbers in the home page's opening section. */
 export const HERO_STATS: [string, string][] = [
-  ['2,300+', 'dark stores digitised at Blinkit'],
+  ['3,500+', 'dark stores digitised at Blinkit'],
   ['₹100 Cr+', 'D2C revenue a year at Shopdeck'],
   ['₹235 Cr+', 'capital proposals evaluated at Adani'],
   ['99.64%ile', 'CAT 2022, of 200,000+'],
@@ -30,8 +30,8 @@ export type Role = {
   id: string; company: string; /** Shorter name for one-line lists. */ short?: string; title: string; period: string; months: string; points: string[]; key: string; keyLabel: string
 }
 export const ROLES: Role[] = [
-  { id: 'blinkit', company: 'Blinkit', key: '2,300+', keyLabel: 'dark stores', title: 'Generalist | Strategy, Growth & Product', period: 'May 2025 – Present', months: 'Current role', points: [
-    "Led Ops & Product Strategy to digitize 100% of 2,300+ stores via co-designed mapping logic for optimized picking & putaway.",
+  { id: 'blinkit', company: 'Blinkit', key: '3,500+', keyLabel: 'dark stores', title: 'Generalist | Strategy, Growth & Product', period: 'May 2025 – Present', months: 'Current role', points: [
+    "Led Ops & Product Strategy to digitize 100% of 3,500+ stores via co-designed mapping logic for optimized picking & putaway.",
     "Led field discovery across 50+ stores to diagnose workflow gaps; built mobile/HSD validation gates, cutting errors by >70%.",
     "Reduced inventory variance by 43% across 2,300+ stores by building audit-prioritization logic and an execution dashboard.",
     "Improved SKU placement accuracy by 22% and cut complaints by 23% via 4 diagnostic heatmaps flagging pick-location gaps.",
@@ -108,7 +108,7 @@ export const PROJECTS: Project[] = [
       caption: 'The store layout prototype shows how aisle and rack positions were mapped before pick sequences could be tested.',
     },
     body: 'After visiting 50+ stores, I piloted a change to the order of items on the pick list. Pickers followed the planned route more often and spent 10% less time per item.',
-    metrics: [['43% → 92%', 'Pick-path adherence'], ['+7.5%', 'Throughput'], ['2,300+', 'Stores digitised'], ['−43%', 'Inventory variance']],
+    metrics: [['43% → 92%', 'Pick-path adherence'], ['+7.5%', 'Throughput'], ['3,500+', 'Stores digitised'], ['−43%', 'Inventory variance']],
     visual: { type: 'photo', src: '/work/warehouse-overview.webp', alt: 'Overhead model of a Blinkit dark store with the planned pick route' },
     points: [
       'Led field discovery across 50+ stores to find where picking and putaway broke down.',

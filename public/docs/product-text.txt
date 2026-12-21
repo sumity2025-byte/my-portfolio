@@ -1,10 +1,11 @@
 Sumit Yadav Total Full-Time Experience: 40 Months
+Total Internship Experience: 13 Months
 IIM Calcutta MBA | B.Tech, NIT Kurukshetra | Product Management & Growth
 Gurugram, India | sumity2025@email.iimcal.ac.in | +91 97285 02596 | linkedin.com/in/sumit-yadav1 | iimsumit.vercel.app
 Work Experience
 Blinkit Commerce Pvt Ltd (Blinkit), Gurugram May 2025 - Present (19 months)
 Generalist | Product, Strategy & Operations
-- Co-defined product roadmap, PRDs & spatial mapping logic for dashboard/HSD workflows; digitized 100% of 2,300+ dark stores.
+- Co-defined product roadmap, PRDs & spatial mapping logic for dashboard/HSD workflows; digitized 100% of 3,500+ dark stores.
 - Translated 50+ dark store visits into Figma mobile/HSD user journeys with validation gates, reducing digitization errors by >70%.
 - Launched 4 spatial heatmaps to guide inventory placement; raised SKU placement accuracy by 22% and cut complaints by 23%.
 - Drove product-led redesign of LT-store racks, shelves & bins; lifted GMV per sq. ft. by 18% and increased space utilisation by 1.5x.
