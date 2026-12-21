@@ -2,9 +2,13 @@
 // normally on the left while a sticky panel on the right wipes from one project to the next and
 // the section's background tint follows along. Scrubbed to the scrollbar, so it never runs ahead of you.
 import { useRef } from 'react'
+import { ArrowRight } from 'lucide-react'
+import { caseWalkthroughs } from '../caseWalkthroughs'
+import type { Project } from '../data'
+import { TLink } from './PageTransition'
 import { gsap, useGSAP } from '../lib/gsap'
 
-export type ShowcaseItem = { tag: string; title: string; body: string; metrics: string[][]; tone: 'orange' | 'blue' | 'yellow' | 'ink' }
+type ShowcaseItem = Pick<Project, 'id' | 'tag' | 'title' | 'body' | 'metrics' | 'tone'>
 const TINT = { orange: '#fff0e8', blue: '#eaf0ff', yellow: '#fff6dc', ink: '#ecebe6' }
 
 export function Showcase({ items }: { items: ShowcaseItem[] }) {
@@ -55,6 +59,9 @@ export function Showcase({ items }: { items: ShowcaseItem[] }) {
                 <p className="eyebrow">{pad(i + 1)} / {pad(n)} · {it.tag}</p>
                 <h2>{it.title}</h2>
                 <p className="sc-desc">{it.body}</p>
+                {caseWalkthroughs[it.id] && <TLink className="case-walkthrough-link" to={'/projects/' + it.id}>
+                  Walk through the decision <ArrowRight size={17} aria-hidden="true" />
+                </TLink>}
               </div>
             </article>
           ))}

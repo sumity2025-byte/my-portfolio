@@ -1,4 +1,6 @@
 import { ROLES } from '../data'
+import { caseWalkthroughs } from '../caseWalkthroughs'
+import { ArrowRight } from 'lucide-react'
 import { PageHead } from '../components/Chrome'
 import WorkSamples from '../components/WorkSamples'
 import { TLink } from '../fx/PageTransition'
@@ -20,6 +22,9 @@ export default function Work() {
             <p className="role-title">{r.title}</p>
           </header>
           <ul className="role-points">{r.points.map(point => <li key={point}>{point}</li>)}</ul>
+          {caseWalkthroughs[r.id] && <TLink className="case-walkthrough-link" to={'/projects/' + r.id}>
+            Walk through the decision <ArrowRight size={17} aria-hidden="true" />
+          </TLink>}
           <WorkSamples role={r.id} />
         </article>
       )}</div>

@@ -1,0 +1,26 @@
+.walkthrough-back { margin-top: 18px; }
+.walkthrough-back a, .walkthrough-result a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
+.walkthrough-back + .page-head { padding: 24px 0 32px; }
+.walkthrough-back + .page-head .display { max-width: 17ch; font-size: clamp(2.7rem, 8vw, 6.5rem); }
+.walkthrough-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; gap: 20px; }
+.walkthrough-steps h2 { margin-bottom: 12px; font-size: clamp(1.8rem, 4vw, 2.8rem); }
+.walkthrough-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; list-style: none; }
+.walkthrough-controls button { display: grid; align-content: start; gap: 4px; width: 100%; height: 100%; min-height: 56px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: 650 .86rem/1.3 var(--sans); text-align: left; cursor: pointer; }
+.walkthrough-controls button .mono { color: var(--orange-text); font-size: .75rem; }
+.walkthrough-controls button[aria-pressed=true] { border-color: var(--ink); background: var(--ink); color: var(--bg); }
+.walkthrough-controls button[aria-pressed=true] .mono { color: #ff8b60; }
+.walkthrough-step { margin-top: 10px; padding: 18px; border-left: 3px solid var(--orange); background: var(--bg2); }
+.walkthrough-step h3 { margin-bottom: 9px; font-size: 1.6rem; }
+.walkthrough-result { padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg2); color: var(--ink); }
+.walkthrough-result.tone-orange { background: #fff0e8; }
+.walkthrough-result.tone-blue { background: #eaf0ff; }
+.walkthrough-result.tone-yellow { background: #fff6dc; }
+.walkthrough-result .eyebrow { margin-bottom: 6px; color: inherit; }
+.walkthrough-value { font: 900 clamp(2.8rem, 6vw, 4.5rem)/.94 var(--display); }
+.walkthrough-metric { margin: 4px 0 12px; font-weight: 650; }
+.walkthrough-result a { margin-top: 8px; }
+.walkthrough-evidence { grid-column: 1; margin-top: 0; }
+@media (max-width: 720px) {
+  .walkthrough-grid { grid-template-columns: minmax(0, 1fr); }
+  .walkthrough-controls button { padding: 8px; overflow-wrap: anywhere; }
+}

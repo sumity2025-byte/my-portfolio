@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react'
 import { FEATURED_CASES, type Project } from '../data'
+import { caseWalkthroughs } from '../caseWalkthroughs'
 import { TLink } from '../fx/PageTransition'
 import { lockScroll, REDUCED } from '../lib/gsap'
 import './cases.css'
@@ -74,6 +75,9 @@ function CaseDialog({ item, index, onClose, onNext }: { item: Project; index: nu
           <h3>What I did</h3>
           <ul className="case-points">{item.points.map(point => <li key={point}>{point}</li>)}</ul>
         </>}
+        {caseWalkthroughs[item.id] && <TLink className="case-walkthrough-link" to={'/projects/' + item.id}>
+          Walk through the decision <ArrowRight size={17} aria-hidden="true" />
+        </TLink>}
         <div className="case-actions">
           <TLink to={item.to}>See evidence <ArrowUpRight size={17} aria-hidden="true" /></TLink>
           <button type="button" onClick={onNext}>Next case <ArrowRight size={17} aria-hidden="true" /></button>

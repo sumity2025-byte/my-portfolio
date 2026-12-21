@@ -62,7 +62,7 @@ export function Nav() {
     <TLink to="/" className="home-link" aria-current={pathname === '/' ? 'page' : undefined}>Home</TLink>
     <nav className="primary-nav" aria-label="Primary">
       <TLink to="/work" aria-current={pathname === '/work' ? 'page' : undefined}>Work</TLink>
-      <TLink to="/projects" aria-current={pathname === '/projects' ? 'page' : undefined}>Case studies</TLink>
+      <TLink to="/projects" aria-current={pathname.startsWith('/projects/') || pathname === '/projects' ? 'page' : undefined}>Case studies</TLink>
       <TLink to="/awards" aria-current={pathname === '/awards' ? 'page' : undefined}>Awards</TLink>
       <button ref={button} className="menu-button" type="button" aria-expanded={open} aria-controls="site-menu"
         aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(value => !value)}>
@@ -76,7 +76,7 @@ export function Nav() {
         <section><h2>Activities &amp; recognition</h2><MenuLinks links={ACTIVITY_LINKS} /></section>
         <section><h2>Résumés</h2>
           <div className="menu-cvs">
-            <CvLink className="menu-cv-primary" cv="strategy">Strategy CV</CvLink>
+            <CvLink cv="strategy">Strategy CV</CvLink>
             <CvLink cv="product">Product &amp; Growth CV</CvLink>
           </div>
         </section>
@@ -127,7 +127,7 @@ export function Footer() {
       <p className="footer-phone"><a href={'tel:' + SITE.phone}>{SITE.phoneLabel}</a> · <a href={SITE.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a></p>
       <div className="footer-actions">
         <CvLink className="footer-cv" cv="strategy">Strategy CV</CvLink>
-        <CvLink cv="product">Product &amp; Growth CV</CvLink>
+        <CvLink className="footer-cv" cv="product">Product &amp; Growth CV</CvLink>
         <a href={SITE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </div>
       <nav className="footer-links" aria-label="Portfolio directory">

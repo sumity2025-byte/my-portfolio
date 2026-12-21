@@ -52,7 +52,7 @@ export const ROLES: Role[] = [
   ]},
   { id: 'shopdeck', company: 'Shopdeck', key: '₹100 Cr+', keyLabel: 'revenue a year', title: 'Assistant Manager – Growth', period: 'Sep 2022 – May 2023', months: '8 mo', points: [
     "Drove INR 100 Cr+/annum for 80+ clients; grew orders 0→3M/year via CTR, CPR, and drop-off funnel optimization.",
-    "Boosted profitability of 42 firms (118% inc.) from a portfolio of 80+ D2C clients through persistent growth troubleshooting.",
+    "Helped 42 sellers in a portfolio of 80+ reach profitability by diagnosing where orders and margin were lost.",
     "Authored 100-point pre-live checklist and 25-step campaign SOP; standardized go-live for 500+ clients and 80 consultants.",
     "Achieved 92% action compliance – highest in the team – by institutionalizing structured query resolution across 80+ clients.",
     "Scoped 20+ Superset dashboards; cut consultant analysis time by 30% and reduced client escalation meetings by 20/week.",
@@ -127,7 +127,7 @@ export const PROJECTS: Project[] = [
       caption: 'This decision tree helped consultants distinguish one-off return spikes from recurring problems.',
     },
     body: 'I traced returns and ad performance across 80+ brands, then gave consultants a decision tree to diagnose each merchant’s drop in profitability.',
-    metrics: [['+118%', 'Profitability across 42 brands'], ['₹100 Cr+', 'Annual portfolio revenue'], ['3M', 'Orders per year']],
+    metrics: [['42', 'Sellers reached profitability'], ['₹100 Cr+', 'Annual portfolio revenue'], ['3M', 'Orders per year']],
     visual: { type: 'photo', src: '/docs/WhatsApp_Image_2026-04-14_at_5_21_03_AM.jpeg', alt: 'Handwritten Shopdeck decision tree for diagnosing returns' },
     points: [
       'Drew a returns decision tree so consultants could tell a one-off spike from a persistent problem.',

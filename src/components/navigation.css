@@ -20,7 +20,7 @@ html.scroll-locked { overflow: hidden; }
 .site-menu li a[aria-current=page] { color: var(--orange-text); }
 .menu-cvs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
 .menu-cvs a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 10px; border: 1.5px solid var(--ink); border-radius: 12px; font-size: .9rem; font-weight: 650; text-align: center; }
-.menu-cvs .menu-cv-primary { background: var(--ink); color: var(--bg); }
+.menu-cvs a { background: var(--ink); color: var(--bg); }
 
 /* Contact bar: phones and tablets only. */
 .contact-bar { position: fixed; inset: auto 0 0; z-index: 60; display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 6px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); background: var(--ink); }

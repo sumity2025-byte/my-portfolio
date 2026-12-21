@@ -7,7 +7,7 @@ import { gsap, REDUCED, useGSAP } from '../lib/gsap'
 const DELTAS = [
   ['−23%', 'Complaints', 'Four diagnostic heatmaps on the spatial engine; placement accuracy up 22%.'],
   ['−43%', 'Inventory variance', 'Prioritization engine and execution dashboard across 2,300+ stores.'],
-  ['+118%', 'Profitability', 'Across 42 firms from a portfolio of 80+ D2C clients.'],
+  ['42', 'Sellers reached profitability', 'From a portfolio of more than 80 D2C sellers.'],
 ]
 
 export default function Proof() {
@@ -23,7 +23,7 @@ export default function Proof() {
         <div className="wrap">
           <Scramble><p className="eyebrow">Product & growth results</p></Scramble>
           <BlockReveal onScroll={false} delay={0.15}><h1 className="display">One pilot.<br /><span className="o">Doubled adherence.</span></h1></BlockReveal>
-          <LineRise onScroll={false} delay={0.5}><p className="lede">Changing the pick sequence at Blinkit helped teams follow a faster route. At Shopdeck, diagnosing where brands lost margin helped improve profitability across 42 businesses.</p></LineRise>
+          <LineRise onScroll={false} delay={0.5}><p className="lede">Changing the pick sequence at Blinkit helped teams follow a faster route. At Shopdeck, diagnosing where brands lost margin helped 42 sellers reach profitability.</p></LineRise>
         </div>
       </DotGrid>
       <section className="wrap proof-bars" ref={bars}>

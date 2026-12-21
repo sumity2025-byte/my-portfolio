@@ -10,6 +10,8 @@ import Home from './pages/Home'
 import Chapter from './pages/Chapter'
 import { chapterIds, pageTitles } from './chapters'
 import Projects from './pages/Projects'
+import CaseWalkthrough from './pages/CaseWalkthrough'
+import { PROJECTS } from './data'
 import Skills from './pages/Skills'
 import Story from './pages/Story'
 import Work from './pages/Work'
@@ -28,7 +30,8 @@ function Shell() {
   const loc = useLocation()
   const previousSection = loc.pathname === '/' ? oldSections[loc.hash.slice(1)] : undefined
   useEffect(() => {
-    const title = pageTitles[loc.pathname]
+    const caseId = loc.pathname.startsWith('/projects/') ? loc.pathname.slice('/projects/'.length) : ''
+    const title = PROJECTS.find(project => project.id === caseId)?.title ?? pageTitles[loc.pathname]
     document.title = title && title !== 'Home' ? title + ' · Sumit Yadav' : 'Sumit Yadav · Strategy, consulting, product & growth'
   }, [loc.pathname])
   useEffect(() => { startLenis() }, [])
@@ -47,6 +50,7 @@ function Shell() {
           <Route path="/story" element={<Story />} />
           <Route path="/work" element={<Work />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/projects/:id" element={<CaseWalkthrough />} />
           <Route path="/proof" element={<Suspense fallback={<p className="page-head wrap" role="status">Loading results…</p>}><Proof /></Suspense>} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/education" element={<Education />} />

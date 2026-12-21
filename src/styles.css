@@ -161,3 +161,5 @@ main { position: relative; }
 .document-shelf {padding-block:clamp(35px,5vw,85px);border-top:1px solid var(--line)}
 button,input,select,textarea {font-family:var(--sans)}
 @media(max-width:600px){.proof-hero{min-height:65svh}}
+
+.case-walkthrough-link { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin-top: 8px; font-size: .92rem; font-weight: 700; color: var(--orange-text); text-decoration: underline; text-underline-offset: 4px; }

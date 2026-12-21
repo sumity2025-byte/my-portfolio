@@ -10,7 +10,7 @@
 .home-lede { margin-top: 12px; max-width: 46ch; font-size: 1.06rem; line-height: 1.48; text-wrap: pretty; }
 .home-cv-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .home-cv-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--ink); border-radius: 999px; font-size: .82rem; font-weight: 650; }
-.home-cv-link:first-child { background: var(--ink); color: var(--bg); }
+.home-cv-link { background: var(--ink); color: var(--bg); }
 .home-cv-link:is(:hover, :focus-visible) { background: var(--orange); border-color: var(--orange); color: var(--ink); }
 @media (max-width: 359px) {
   .home-cv-link { padding-inline: 9px; font-size: .78rem; }
