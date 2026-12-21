@@ -91,6 +91,8 @@ export type Project = {
   tone: 'orange' | 'blue' | 'yellow' | 'ink'
   to: string
   visual: CaseVisual
+  contribution?: string
+  evidence?: { src: string; alt: string; caption: string }
   /** "What I did", shown when a featured case is opened. */
   points?: string[]
 }
@@ -99,6 +101,12 @@ export const PROJECTS: Project[] = [
   {
     id: 'blinkit', tag: 'Blinkit', discipline: 'Product discovery', tone: 'orange', to: '/work#blinkit',
     title: 'Which pick list should Blinkit roll out?',
+    contribution: 'Piloted a new pick sequence and helped scale it across India.',
+    evidence: {
+      src: '/work/evidence/layout-detail.webp',
+      alt: 'Blinkit prototype showing rack positions inside a store aisle',
+      caption: 'The store layout prototype shows how aisle and rack positions were mapped before pick sequences could be tested.',
+    },
     body: 'After visiting 50+ stores, I piloted a change to the order of items on the pick list. Pickers followed the planned route more often and spent 10% less time per item.',
     metrics: [['43% → 92%', 'Pick-path adherence'], ['+7.5%', 'Throughput'], ['2,300+', 'Stores digitised'], ['−43%', 'Inventory variance']],
     visual: { type: 'photo', src: '/work/warehouse-overview.webp', alt: 'Overhead model of a Blinkit dark store with the planned pick route' },
@@ -112,6 +120,12 @@ export const PROJECTS: Project[] = [
   {
     id: 'shopdeck', tag: 'Shopdeck', discipline: 'Growth strategy', tone: 'blue', to: '/work#shopdeck',
     title: 'Finding where merchants lost margin',
+    contribution: 'Built a diagnostic playbook for merchant returns and ad performance.',
+    evidence: {
+      src: '/docs/WhatsApp_Image_2026-04-14_at_5_21_03_AM.jpeg',
+      alt: 'Handwritten decision tree for diagnosing spikes in returns',
+      caption: 'This decision tree helped consultants distinguish one-off return spikes from recurring problems.',
+    },
     body: 'I traced returns and ad performance across 80+ brands, then gave consultants a decision tree to diagnose each merchant’s drop in profitability.',
     metrics: [['+118%', 'Profitability across 42 brands'], ['₹100 Cr+', 'Annual portfolio revenue'], ['3M', 'Orders per year']],
     visual: { type: 'photo', src: '/docs/WhatsApp_Image_2026-04-14_at_5_21_03_AM.jpeg', alt: 'Handwritten Shopdeck decision tree for diagnosing returns' },
@@ -125,6 +139,12 @@ export const PROJECTS: Project[] = [
   {
     id: 'accenture', tag: 'Accenture', discipline: 'Commercial strategy', tone: 'yellow', to: '/work#accenture',
     title: 'What should mine drilling cost?',
+    contribution: 'Compared five bids and modelled the underlying drilling costs.',
+    evidence: {
+      src: '/work/evidence/accenture-internship.webp',
+      alt: 'Accenture Strategy internship completion certificate',
+      caption: 'Accenture’s completion certificate identifies the engagement as procurement of drilling services.',
+    },
     body: 'I compared five international bids and built a bottom-up model for underground drilling. Breaking down the price exposed the cost drivers the client could negotiate.',
     metrics: [['10%', 'Potential budget saving'], ['5', 'Vendor proposals'], ['50+', 'Bid criteria'], ['15+', 'Cost drivers']],
     visual: { type: 'figures', label: 'Building the should-cost model', items: [['5', 'International bids'], ['50+', 'Bid criteria'], ['15+', 'Cost drivers']] },
@@ -137,6 +157,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'x-culture', tag: 'X-Culture', discipline: 'Market entry', tone: 'blue', to: '/work#x-culture',
     title: 'Taking a consumer brand into a new market',
+    contribution: 'Led market-entry planning, including pricing and product adaptation.',
     body: 'I led market-entry planning for a consumer goods client. Our global team benchmarked competitors, compared pricing and recommended how the product should change for the new market.',
     metrics: [['Top 5%', 'Peer rating among 6,500+ students'], ['Top 40%', 'Team report among 1,000+ teams'], ['4.9/5', 'Individual peer rating'], ['5.2/7', 'Team report score']],
     visual: { type: 'document', src: '/work/evidence/x-culture-certificate.webp', alt: 'X-Culture international business consulting certificate for the client expansion project' },
@@ -149,6 +170,7 @@ export const PROJECTS: Project[] = [
   {
     id: 'adani', tag: 'Adani', discipline: 'Capital investment', tone: 'ink', to: '/work#adani',
     title: 'Comparing bids for two plant investments',
+    contribution: 'Consolidated supplier proposals into a common bid comparison.',
     body: 'I evaluated proposals from 15+ international suppliers. I consolidated more than 200 technical documents into a bid report so the team could compare suppliers on a common basis.',
     metrics: [['₹235 Cr+', 'Capital expenditure evaluated'], ['15+', 'International suppliers'], ['200+', 'Technical documents']],
     visual: { type: 'figures', label: 'Capital proposals reviewed', items: [['₹180 Cr+', 'Materials handling'], ['₹55 Cr+', 'Steam dryer']] },

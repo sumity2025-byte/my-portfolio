@@ -60,12 +60,16 @@ function CaseDialog({ item, index, onClose, onNext }: { item: Project; index: nu
         <button ref={back} type="button" onClick={onClose}><ArrowLeft size={20} aria-hidden="true" />Back to home</button>
         <span>Case {index + 1} of {count}</span>
       </div>
-      <div className="case-sheet-visual"><CaseVisual item={item} detail /></div>
+      {!item.evidence && <div className="case-sheet-visual"><CaseVisual item={item} detail /></div>}
       <div className="case-sheet-body">
         <p className="case-tag">{item.tag} · {item.discipline}</p>
         <h2 id="case-sheet-title">{item.title}</h2>
         <p className="case-summary">{item.body}</p>
         <dl className="case-metrics">{item.metrics.map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+        {item.evidence && <figure className="case-evidence">
+          <img src={item.evidence.src} alt={item.evidence.alt} decoding="async" />
+          <figcaption>{item.evidence.caption}</figcaption>
+        </figure>}
         {item.points && <>
           <h3>What I did</h3>
           <ul className="case-points">{item.points.map(point => <li key={point}>{point}</li>)}</ul>
@@ -184,6 +188,7 @@ export default function CaseCarousel() {
           <span className="case-card-body">
             <span className="case-tag">{item.tag} · {item.discipline}</span>
             <span className="case-card-title">{item.title}</span>
+            {item.contribution && <span className="case-contribution">{item.contribution}</span>}
             <span className="case-card-result">
               <span><b>{item.metrics[0][0]}</b><small>{item.metrics[0][1]}</small></span>
               <span className="case-card-arrow" aria-hidden="true"><ArrowRight size={18} /></span>

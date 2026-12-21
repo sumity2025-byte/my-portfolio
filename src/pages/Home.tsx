@@ -1,8 +1,11 @@
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown, FileText } from 'lucide-react'
 import { EMPLOYERS, HERO_STATS, ROLES } from '../data'
 import CaseCarousel from '../components/CaseCarousel'
+import { CvLink } from '../components/CvViewer'
 import { TLink } from '../fx/PageTransition'
 import './home.css'
+
+const featuredRoles = ['blinkit', 'shopdeck', 'accenture'].map(id => ROLES.find(role => role.id === id)!)
 
 export default function Home() {
   return <>
@@ -13,7 +16,11 @@ export default function Home() {
           <h1 className="display home-name" id="home-title"><span>Sumit</span> <span>Yadav<span className="o">.</span></span></h1>
           <img className="home-crest" src="/logos/iim-calcutta.png" alt="IIM Calcutta" width="88" height="88" />
         </div>
-        <p className="home-lede">I work across business strategy, consulting, growth, and product. I’ve scoped a product rollout at Blinkit, worked on funnel conversion at Shopdeck, and built a cost model at Accenture Strategy. The case studies below show how I use research and data to make decisions.</p>
+        <p className="home-lede">I tested a store rollout at Blinkit, traced merchant margin losses at Shopdeck, and evaluated drilling bids at Accenture Strategy.</p>
+        <div className="home-cv-actions">
+          <CvLink className="home-cv-link" cv="strategy"><FileText size={16} aria-hidden="true" />Strategy CV</CvLink>
+          <CvLink className="home-cv-link" cv="product"><FileText size={16} aria-hidden="true" />Product &amp; Growth CV</CvLink>
+        </div>
         <ul className="employers" aria-label="Organisations I have worked with">{EMPLOYERS.map(employer =>
           <li key={employer.name}>{employer.src
             ? <img src={employer.src} alt={employer.name} width={employer.width} height={employer.height} />
@@ -30,9 +37,9 @@ export default function Home() {
     <section className="home-experience wrap" aria-labelledby="experience-title">
       <div className="home-section-head">
         <h2 id="experience-title">Experience</h2>
-        <TLink to="/work">39 months full-time · Details</TLink>
+        <TLink to="/work">All work experience</TLink>
       </div>
-      <div className="role-rows">{ROLES.map(role =>
+      <div className="role-rows">{featuredRoles.map(role =>
         <details key={role.id}>
           <summary>
             <span className="role-main">
@@ -58,7 +65,6 @@ export default function Home() {
         <div><b>IIM Calcutta</b><span>MBA · 2023–25</span></div>
         <div><b>NIT Kurukshetra</b><span>B.Tech, Mechanical · 8.36 CGPA</span></div>
       </div>
-      <p className="education-also"><b>Also:</b> GATE AIR 2,070 (top 2%) · 1st of 20+ teams, Junkyard War · 1,000+ hours mentoring with Shiksha</p>
     </section>
   </>
 }
